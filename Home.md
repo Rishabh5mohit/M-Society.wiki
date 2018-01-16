@@ -1,1 +1,1 @@
-Welcome to the Social-networking-database wiki!
+Hello and welcome to the Society management System Wiki, the encyclopedia for the working of the site and app, that anyone can edit. Please feel free to contribute to our site and help us complete our goal to build the most informative site for the same .From all the editors here at the Society management Wiki, thank you for your contributions.
